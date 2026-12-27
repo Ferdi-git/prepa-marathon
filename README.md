@@ -1,6 +1,6 @@
 # Prépa marathon
 
-Appli de préparation au Marathon du Clair de Lune (15 mai 2027), à quatre. Elle s'installe sur iPhone et Android depuis le navigateur.
+Appli de préparation au marathon entre amis. Chacun choisit sa course parmi six marathons français de 2027. Elle s'installe sur iPhone et Android depuis le navigateur.
 
 ## Les fichiers
 - `index.html`, `app.js` : les écrans
